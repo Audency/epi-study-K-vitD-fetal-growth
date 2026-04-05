@@ -1,0 +1,24 @@
+# Sensitive data - DO NOT COMMIT
+*.sav
+*.dta
+
+# Raw data files (contain participant data)
+vitD*.xlsx
+vitD*.xls
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# R session
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large files
+*.tiff
+*.bmp
+
+# Word documents (reports are in outputs/)
+# Keep only the final report
